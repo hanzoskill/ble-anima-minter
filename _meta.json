@@ -1,0 +1,11 @@
+{
+  "owner": "penguinx01",
+  "slug": "ble-anima-minter",
+  "displayName": "BLE → $ANIMA Minter",
+  "latest": {
+    "version": "1.0.0",
+    "publishedAt": 1769407871485,
+    "commit": "https://github.com/bot/skills/commit/357cb3f28b27f4f09ae42ffe4c3298b7d1e073a6"
+  },
+  "history": []
+}
